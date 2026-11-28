@@ -1,5 +1,9 @@
 # Marketing Microservice
 
+> **New to this project? Start with [`handover/README.md`](handover/README.md)**: what the app is
+> today (Gudz Marketing), how it was built, how production works, accounts and open items. Parts
+> of this README predate sign-in with Clerk and the real platform integrations.
+
 Standalone, multi-tenant service that connects Meta Ads, Google Ads and Instagram, normalizes their
 data into one model, and exposes spend, campaign, engagement and messaging analytics.
 
