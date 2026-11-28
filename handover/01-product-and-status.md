@@ -50,13 +50,3 @@ app says so instead of guessing.
 | **WhatsApp**          | Verified: real inbound and reply on production (2026-11-03) after the WhatsApp Meta app was published. Template management, saved replies and the locked reply box after 24 hours are built; a real template send has not been tested yet. Onboarding other businesses needs Meta's Tech Provider App Review (open). Numbers also used in the WhatsApp Business app: untested. |
 
 Details and next steps for each: [07-open-items.md](07-open-items.md).
-
-## Demo video
-
-A 2½-minute narrated demo (1080p, English subtitles, made-up data) was made on 2026-11-25 for
-YouTube and a portfolio. It and the scripts that produced it are in `out/demo-video/` on the
-previous owner's PC only (the folder is ignored by git): `gudz-marketing-demo.mp4`,
-`gudz-marketing-demo-clean.mp4`, `gudz-marketing-demo.srt`, and the pipeline (`script.json`
-narration, `tts.py` voice with edge-tts, `record.mjs` Playwright recording, `assemble.py` final
-cut). It uses a local demo organization and made-up answers, so it shows no real customer
-data. Ask the previous owner for a copy.

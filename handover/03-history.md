@@ -62,7 +62,6 @@ are on GitHub; `git show <id>` gives the full change.
 - **11-10 Organic analytics:** Instagram analytics for Unified Login connections (cbe05e1) and
   YouTube per-video analytics, totals, chart and video page (a31ff0f).
 - **11-12 Sign-in redirect (b93e098):** signed-out visitors go to the app's own `/sign-in`.
-- **11-25 Demo video** (outside the repo, see [01](01-product-and-status.md#demo-video)).
 - **11-27** Old local scratch copies of the repo were deleted; only the main checkout remains.
 
 Production today: Convex runs a31ff0f, Vercel runs `main` b93e098 (the frontend-only fix after it

@@ -12,7 +12,6 @@ changed during implementation (each feature's commit message and its docs say wh
 | [inbox-locked-composer-plan.md](inbox-locked-composer-plan.md)                 | Locked reply box when the 24-hour window is closed               | 0776775                              |
 | [org-reporting-currency-plan.md](org-reporting-currency-plan.md)               | INR / India time defaults and the Reporting settings             | 4e89adf                              |
 | [organic-analytics-plan.md](organic-analytics-plan.md)                         | Instagram organic for Unified Login, YouTube per-video analytics | cbe05e1, a31ff0f                     |
-| [demo-video-plan.md](demo-video-plan.md)                                       | The demo video (outside the repo)                                | `out/demo-video/` on the old PC      |
 
 Plans for the earlier phases (0–10, Google Ads, Meta Ads, WhatsApp, YouTube, Instagram DMs) were
 written into the architecture decision records instead: [`docs/adr/`](../../docs/adr/).

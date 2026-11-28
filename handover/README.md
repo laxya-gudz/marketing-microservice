@@ -58,8 +58,6 @@ map; `docs/` is the territory.
 - [ ] Give the successor admin access to: the GitHub repo, the Vercel project, the Convex team
       and project, the Clerk application, the Meta business portfolio and its apps, and the
       Google Cloud projects (details in [06](06-accounts-and-access.md)).
-- [ ] Hand over the demo video, which exists only on the old PC (`out/demo-video/`, ignored by
-      git); see [01](01-product-and-status.md#demo-video).
 - [ ] Decide whether the GitHub repo should stay public.
 - [ ] After access is transferred, sign out of and revoke your personal tokens on the old PC
       (Convex CLI login, GitHub credentials, any deploy keys you created), and ask the successor
